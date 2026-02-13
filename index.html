@@ -1,67 +1,203 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Omsai Portfolio</title>
+    <title>Muluga Omsai Vishnuvardhanareddy | Embedded Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
         body {
-            font-family: Arial;
             margin: 0;
-            background-color: #f4f4f4;
-            text-align: center;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #0a0f1c;
+            color: #e2e8f0;
         }
+
         header {
-            background: #111;
-            color: white;
-            padding: 40px;
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #111827, #0a0f1c);
         }
+
+        header h1 {
+            font-size: 34px;
+            color: #00f5ff;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #94a3b8;
+            font-size: 18px;
+        }
+
+        .contact {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
         section {
-            padding: 40px;
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
         }
-        .project {
-            background: white;
-            margin: 20px;
+
+        h2 {
+            color: #00f5ff;
+            border-left: 4px solid #00f5ff;
+            padding-left: 10px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #111827;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #00f5ff;
+            color: #0a0f1c;
+            padding: 8px 14px;
+            margin: 6px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
             padding: 20px;
-            border-radius: 10px;
+            background: #111827;
+            font-size: 14px;
+            margin-top: 40px;
+            color: #94a3b8;
         }
-        button {
-            padding: 10px 20px;
-            background: #007BFF;
-            color: white;
-            border: none;
-            border-radius: 5px;
+
+        .highlight {
+            color: #00f5ff;
+            font-weight: bold;
         }
     </style>
 </head>
+
 <body>
 
 <header>
-    <h1>Omsai Vishnuvardhanareddy</h1>
-    <p>System-Level Simulation | C Programmer | NoC Enthusiast</p>
-    <button>View Projects</button>
+    <h1>Muluga Omsai Vishnuvardhanareddy</h1>
+    <p>Embedded Systems Engineer | Firmware Developer | C Programmer</p>
+    <div class="contact">
+        📞 +91 9666307304 | ✉️ omsaivishnuvardhanreddy919@gmail.com
+    </div>
 </header>
 
 <section>
-    <h2>About Me</h2>
-    <p>I am an Electronics student focused on System-Level Simulation and C programming. I am working on asynchronous circular buffer implementation for NoC systems.</p>
-</section>
-
-<section>
-    <h2>Skills</h2>
-    <p>C Programming | Data Structures | NoC | Circular Buffers | Git</p>
-</section>
-
-<section>
-    <h2>Projects</h2>
-    <div class="project">
-        <h3>Asynchronous Circular Buffer for NoC</h3>
-        <p>Designed and simulated circular buffer using C with producer-consumer model.</p>
+    <h2>Professional Summary</h2>
+    <div class="card">
+        Passionate <span class="highlight">Embedded Systems Engineer</span> with strong foundation in 
+        C programming, microcontrollers, and communication protocols. 
+        Experienced in designing real-time embedded applications, IoT systems, 
+        and asynchronous data handling architectures. 
+        Seeking opportunities in Firmware and Embedded Software Development.
     </div>
 </section>
 
 <section>
-    <h2>Contact</h2>
-    <p>Email: yourmail@gmail.com</p>
+    <h2>Core Technical Skills</h2>
+    <div class="skills">
+        <span>C</span>
+        <span>C++</span>
+        <span>Embedded C</span>
+        <span>RTOS</span>
+        <span>I2C</span>
+        <span>SPI</span>
+        <span>CAN</span>
+        <span>TCP/IP</span>
+        <span>Microcontrollers</span>
+        <span>IoT Systems</span>
+        <span>Data Structures</span>
+        <span>Debugging</span>
+    </div>
 </section>
+
+<section>
+    <h2>Embedded & Software Projects</h2>
+
+    <div class="card">
+        <strong>Asynchronous Circular Buffer (FIFO) for NoC</strong>
+        <ul>
+            <li>Designed asynchronous FIFO for multi-clock domain communication.</li>
+            <li>Implemented producer-consumer architecture in C.</li>
+            <li>Optimized latency and throughput handling.</li>
+            <li>Focused on data integrity and synchronization challenges.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <strong>Wi-Fi Controlled Robot Car (IoT + Embedded)</strong>
+        <ul>
+            <li>Developed firmware for microcontroller-based robot control.</li>
+            <li>Integrated Wi-Fi module for remote operation.</li>
+            <li>Implemented real-time motor driver control logic.</li>
+            <li>Enabled web-based command interface.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <strong>Footstep Electricity Generator</strong>
+        <ul>
+            <li>Converted mechanical pressure into electrical energy.</li>
+            <li>Designed embedded monitoring system.</li>
+            <li>Implemented energy storage and output regulation logic.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section>
+    <h2>Internship Experience</h2>
+    <div class="card">
+        <strong>Embedded Systems with IoT Intern – Technotran</strong>
+        <ul>
+            <li>Worked on microcontroller-based IoT applications.</li>
+            <li>Implemented communication protocols and peripheral interfacing.</li>
+            <li>Hands-on debugging and firmware testing.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Certifications</h2>
+    <div class="card">
+        <ul>
+            <li>NPTEL – Embedded Systems (12 Weeks)</li>
+            <li>NPTEL – Internet of Things (12 Weeks)</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        B.Tech – Electronics & Communication Engineering  
+        <br>JNTU College of Engineering, Kalikiri (2025)  
+        <br>CGPA: 7.17
+    </div>
+</section>
+
+<footer>
+    © 2026 Muluga Omsai Vishnuvardhanareddy | Embedded Software Portfolio
+</footer>
 
 </body>
 </html>
